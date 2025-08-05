@@ -1,4 +1,4 @@
-# Virtual Environment
+ # Virtual Environment
 venv/
 env/
 ENV/
@@ -61,4 +61,4 @@ Thumbs.db
 # Model files
 *.pkl
 *.pickle
-*.joblib 
+*.joblib
